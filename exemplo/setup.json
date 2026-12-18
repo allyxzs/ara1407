@@ -1,0 +1,11 @@
+{
+  "target": "Orion Nebula (M42)",
+  "bortle": 5,
+  "exposureSec": 120,
+  "frames": 60,
+  "iso": 800,
+  "focalMm": 400,
+  "apertureMm": 80,
+  "pixelUm": 3.76,
+  "targetSnr": 30
+}
